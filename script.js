@@ -15,17 +15,29 @@ if (slides.length > 0) {
     }, 10000);
 }
 
-// pushdown content
-const navItems = document.querySelectorAll('.nav-item');
+// Close an open menu when another opens, on an outside click, or on Escape.
+const menus = document.querySelectorAll('.nav-item details');
 
-navItems.forEach(item => {
-const dropdown = item.querySelector('.dropdown');
-if(dropdown){
-    item.addEventListener('mouseenter', () => {
-    document.querySelector('.main-content').style.transform = 'translateY(50px)';
+menus.forEach(menu => {
+    menu.addEventListener('toggle', () => {
+        if (!menu.open) return;
+        menus.forEach(other => {
+            if (other !== menu) other.open = false;
+        });
     });
-    item.addEventListener('mouseleave', () => {
-    document.querySelector('.main-content').style.transform = '';
+});
+
+document.addEventListener('click', event => {
+    menus.forEach(menu => {
+        if (!menu.contains(event.target)) menu.open = false;
     });
-}
+});
+
+document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const openMenu = [...menus].find(menu => menu.open && menu.contains(event.target));
+    if (openMenu) {
+        openMenu.open = false;
+        openMenu.querySelector('summary').focus();
+    }
 });

@@ -130,25 +130,28 @@ hr {
     transform: scale(1.1);
 }
 
-/* dropdown initial state */
-.dropdown {
-    position: absolute;
-    top: 100%;
-    transform: translateX(-50%); 
-    margin: 0;
-    padding-top: 10px;
-    padding-left: 0;
-    background: white;
-    opacity: 0;
-    pointer-events: none;
-    transition: transform 0.2s ease, opacity 0.2s ease;
+/* Research and Music use native disclosure controls */
+.nav-item summary {
+    cursor: pointer;
+    list-style: none;
 }
 
-/* slide dropdown menu into place */
-.nav-item:hover .dropdown {
-    opacity: 1;
-    transform: translateY(0);
-    pointer-events: auto;
+.nav-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.nav-item summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+.dropdown {
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    margin: 0;
+    padding: 10px 12px 6px 0;
+    background: white;
 }
 
 /* indiv items in dropdown list */
@@ -175,17 +178,6 @@ hr {
     text-decoration: none;
     color: inherit;
 }
-
-/* PUSH ELEMENTS DOWN WHEN HOVERING */
-/* wrap the content below navbar in a container */
-.main-content {
-    transition: transform 0.2s ease;
-}
-
-/* move it down when a nav item is hovered */
-/* .nav:hover + .main-content {
-    transform: translateY(20px); 
-} */
 
 /*  =================
     PUBLICATION STYLING
@@ -290,6 +282,7 @@ footer {
 
 .links {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
 }
@@ -311,4 +304,38 @@ footer {
 
 .song-text {
     text-align: center;
+}
+
+@media (max-width: 480px) {
+    .nav-list {
+        gap: 18px;
+    }
+
+    .nav-item {
+        font-size: 12pt;
+    }
+
+    .nav-item summary,
+    .nav-item > a {
+        display: block;
+        padding: 12px 0;
+    }
+
+    .dropdown-item a {
+        padding: 6px 0;
+    }
+
+    .school-row {
+        gap: 12px;
+        margin-right: 5%;
+        margin-left: 5%;
+    }
+
+    .label {
+        min-width: 0;
+    }
+
+    .text {
+        margin-left: 0;
+    }
 }

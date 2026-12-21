@@ -3,23 +3,26 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Home - Jack Darley, MSc</title>
+        <title>Music - Jack Darley</title>
         <link rel="stylesheet" href="style.css" />
     </head>
     <body>
         <!--HEADER-->
-        <h1><a href="index.html">Jack Darley, MSc</a></h1>
+        <h1><a href="index.html">Jack Darley</a></h1>
 
         <!--dropdown-->
         <hr class="header-line">
         <nav class="nav">
             <ul class="nav-list">
                 <li class="nav-item"><a href="index.html">Home</a></li>
-                <li class="nav-item"><a href="#">Research</a>
-                    <ul class="dropdown">
-                        <li class="dropdown-item"><a href="research-pages/publications.html">Publications</a></li>
-                        <li class="dropdown-item"><a href="research-pages/presentations.html">Presentations</a></li>
-                    </ul>
+                <li class="nav-item">
+                    <details>
+                        <summary>Research</summary>
+                        <ul class="dropdown">
+                            <li class="dropdown-item"><a href="research-pages/publications.html">Publications</a></li>
+                            <li class="dropdown-item"><a href="research-pages/presentations.html">Presentations</a></li>
+                        </ul>
+                    </details>
                 </li>
                 <!-- <li><a href="#">Music</a></li> -->
                 <li class="nav-item"><a href="music.html">Music</a></li>
@@ -127,5 +130,6 @@
             </div>
             <hr class="body-hr">
         </div>
+        <script src="script.js"></script>
     </body>
 </html>
