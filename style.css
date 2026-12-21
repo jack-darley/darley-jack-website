@@ -140,6 +140,23 @@ hr {
     display: none;
 }
 
+.nav-item summary::after {
+    content: "";
+    display: inline-block;
+    width: 0.36em;
+    height: 0.36em;
+    margin-left: 0.4em;
+    vertical-align: 0.15em;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 0.38s ease-in-out;
+}
+
+.nav-item details[open] > summary::after {
+    transform: rotate(45deg);
+}
+
 .nav-item summary:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 4px;
@@ -181,7 +198,7 @@ hr {
 
 /* Move the page only while a navigation menu is open. */
 .nav + :is(.main-content, .music-container) {
-    transition: transform 0.2s ease;
+    transition: transform 0.38s ease-in-out;
 }
 
 .nav:has(.nav-item details[open]) + :is(.main-content, .music-container) {
@@ -189,6 +206,7 @@ hr {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .nav-item summary::after,
     .nav + :is(.main-content, .music-container) {
         transition: none;
     }
