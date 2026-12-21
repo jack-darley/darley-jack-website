@@ -140,21 +140,15 @@ hr {
     display: none;
 }
 
-.nav-item summary::after {
-    content: "";
+.nav-chevron {
     display: inline-block;
-    width: 0.36em;
-    height: 0.36em;
-    margin-left: 0.4em;
-    vertical-align: 0.15em;
-    border-right: 1px solid currentColor;
-    border-bottom: 1px solid currentColor;
-    transform: rotate(-45deg);
+    margin-left: 0.35em;
+    vertical-align: 0.05em;
     transition: transform 0.38s ease-in-out;
 }
 
-.nav-item details[open] > summary::after {
-    transform: rotate(45deg);
+.nav-item details[open] > summary .nav-chevron {
+    transform: rotate(90deg);
 }
 
 .nav-item summary:focus-visible {
@@ -206,7 +200,7 @@ hr {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .nav-item summary::after,
+    .nav-chevron,
     .nav + :is(.main-content, .music-container) {
         transition: none;
     }
@@ -371,4 +365,60 @@ footer {
     .text {
         margin-left: 0;
     }
+}
+
+/* About page */
+.about-page {
+    box-sizing: border-box;
+    max-width: 680px;
+    margin: 0 auto 72px;
+    padding: 0 24px;
+    color: #222;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.about-page h2,
+.about-page h3 {
+    text-align: left;
+}
+
+.about-page h2 {
+    font-size: clamp(30px, 5vw, 40px);
+    line-height: 1.15;
+    font-weight: 500;
+}
+
+.about-page h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.about-page p {
+    margin: 9px 0 0;
+}
+
+.about-page .about-affiliation {
+    margin: 7px 0 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.about-section {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.about-page a {
+    text-underline-offset: 0.18em;
+}
+
+.about-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px 18px;
+    padding: 0;
+    margin: 9px 0 0;
+    list-style: none;
 }

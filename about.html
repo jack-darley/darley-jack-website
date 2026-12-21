@@ -4,7 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>About - Jack Darley</title>
-        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="style.css?v=20261220-nav3" />
     </head>
     <body>
         <!--HEADER-->
@@ -17,7 +17,7 @@
                 <li class="nav-item"><a href="index.html">Home</a></li>
                 <li class="nav-item">
                     <details>
-                        <summary>Research</summary>
+                        <summary>Research<svg class="nav-chevron" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
                         <ul class="dropdown">
                             <li class="dropdown-item"><a href="research-pages/publications.html">Publications</a></li>
                             <li class="dropdown-item"><a href="research-pages/presentations.html">Presentations</a></li>
@@ -27,7 +27,7 @@
                 <!-- <li><a href="#">Music</a></li> -->
                 <li class="nav-item">
                     <details>
-                        <summary>Music</summary>
+                        <summary>Music<svg class="nav-chevron" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
                         <ul class="dropdown">
                             <li class="dropdown-item"><a href="artist-pages/connor.html">Connor Phillips</a></li>
                             <li class="dropdown-item"><a href="artist-pages/xana.html">Xana</a></li>
@@ -35,52 +35,38 @@
                         </ul>
                     </details>
                 </li>
-                <li class="nav-item"><a href="about.html">About</a></li>
+                <li class="nav-item"><a href="about.html" aria-current="page">About</a></li>
             </ul>
         </nav>
 
-        <div class="main-content">
-            <h2>About Me</h2>
-            <hr class="body-hr">
-            <div class="about">
-                <div class="about-container bio">
-                    <p>I’m an MSc student in Hyosub Kim’s Computation, Cognition, and Movement Lab at UBC. I study how we estimate the position of an unseen hand, and how sensory feedback and expectations about where we intended to reach shape that estimate.</p>
-                    <p>More broadly, I’m interested in how the sensorimotor system learns about the body and the environment. Can variation in our movements provide useful sensory evidence for implicit motor adaptation?</p>
-                    <p>Outside the lab, I’m a musician, songwriter, and athlete based in Vancouver, BC.</p>
-                </div>
-                <div class="school-info">
-                    <div class="school-row">
-                        <div class="label">Institution:</div>
-                        <div class="text">University of British Columbia (UBC)</div>
-                    </div>
-                    <div class="school-row">
-                        <div class="label">Faculty:</div>
-                        <div class="text">School of Kinesiology</div>
-                    </div>
-                    <div class="school-row">
-                        <div class="label">Lab:</div>
-                        <div class="text">Dr. Hyosub Kim's Computation, Cognition, and Movement Lab (CCM)</div>
-                    </div>
-                    <!-- <div class="school-row">
-                        <div class="label">Email:</div>
-                        <div class="text"> jdarle01@student.ubc.ca</div>
-                    </div> -->
-                </div>
+        <main class="main-content about-page">
+            <header class="about-intro">
+                <h2>About me</h2>
+                <p class="about-affiliation">MSc student in Kinesiology · University of British Columbia</p>
+                <p>I study how we know where our hands are without looking. In my MSc with Hyosub Kim at the <a href="https://ccmlab.org/">Computation, Cognition, and Movement Lab</a>, I use reaching experiments and computational models to ask how sensory feedback and expectations about a reach shape where we feel our hand to be.</p>
+            </header>
 
-                <!--LINKS-->
-                <div class="about-container links" style="margin-top: 80px;">
-                    <h2>Links</h2>
-                    <hr class="body-hr">
-                    <div class="links">
-                        <a href="https://github.com/jack-darley" target="_blank">GitHub</a>
-                        <a href="https://ccmlab.org/" target="_blank">CCM Lab</a>
-                        <a href="https://scholar.google.com/citations?user=gxTVPF0AAAAJ&amp;hl=en" target="_blank">Google Scholar</a>
-                        <a href="https://balancefalls.ubc.ca/about-us/trainees/jack-darley" target="_blank">UBC Balance and Falls</a>
-                        <a href="https://www.instagram.com/jackdarley_/" target="_blank">Instagram</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <script src="script.js"></script>
+            <section class="about-section" aria-labelledby="research-interests">
+                <h3 id="research-interests">Research interests</h3>
+                <p>I’m interested in how the brain learns about the body and the environment through movement. In particular, can variability from one movement to the next provide useful evidence for implicit motor adaptation?</p>
+            </section>
+
+            <section class="about-section" aria-labelledby="outside-the-lab">
+                <h3 id="outside-the-lab">Outside the lab</h3>
+                <p>I’m a musician, songwriter, and athlete based in Vancouver, BC.</p>
+            </section>
+
+            <section class="about-section" aria-labelledby="about-links">
+                <h3 id="about-links">Links</h3>
+                <ul class="about-links">
+                    <li><a href="https://scholar.google.com/citations?user=gxTVPF0AAAAJ&amp;hl=en">Google Scholar</a></li>
+                    <li><a href="https://ccmlab.org/">CCM Lab</a></li>
+                    <li><a href="https://balancefalls.ubc.ca/about-us/trainees/jack-darley">UBC Balance and Falls</a></li>
+                    <li><a href="https://github.com/jack-darley">GitHub</a></li>
+                    <li><a href="https://www.instagram.com/jackdarley_/">Instagram</a></li>
+                </ul>
+            </section>
+        </main>
+        <script src="script.js?v=20261220-nav3"></script>
     </body>
 </html>
