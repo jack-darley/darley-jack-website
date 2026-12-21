@@ -398,12 +398,29 @@ footer {
     text-underline-offset: 0.18em;
 }
 
-.about-links {
+/* Shared Links section */
+.site-links {
+    max-width: 700px;
+    margin: 48px auto 32px;
+    padding: 0 16px;
+}
+
+.site-links h2 {
+    margin: 0;
+    text-align: center;
+    font-weight: 100;
+}
+
+.site-links-list {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 7px 14px;
+    flex-wrap: wrap;
+    gap: 8px 16px;
     padding: 0;
-    margin: 9px 0 0;
+    margin: 12px 0 0;
     list-style: none;
+}
+
+.site-links-list a {
+    text-underline-offset: 0.18em;
 }
