@@ -179,6 +179,21 @@ hr {
     color: inherit;
 }
 
+/* Move the page only while a navigation menu is open. */
+.nav + :is(.main-content, .music-container) {
+    transition: transform 0.2s ease;
+}
+
+.nav:has(.nav-item details[open]) + :is(.main-content, .music-container) {
+    transform: translateY(50px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav + :is(.main-content, .music-container) {
+        transition: none;
+    }
+}
+
 /*  =================
     PUBLICATION STYLING
     ================= */
